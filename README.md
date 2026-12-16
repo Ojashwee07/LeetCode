@@ -89,6 +89,7 @@ A Curated Collection of LeetCode Problems for Coding Interview Preparation
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ojashwee07/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Ojashwee07/LeetCode/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ojashwee07/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ojashwee07/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Ojashwee07/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ojashwee07/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ojashwee07/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -399,6 +400,7 @@ A Curated Collection of LeetCode Problems for Coding Interview Preparation
 | [3620-network-recovery-pathways](https://github.com/Ojashwee07/LeetCode/tree/master/3620-network-recovery-pathways) |
 | [3665-twisted-mirror-path-count](https://github.com/Ojashwee07/LeetCode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Ojashwee07/LeetCode/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ojashwee07/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ojashwee07/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Topological Sort
 |  |
