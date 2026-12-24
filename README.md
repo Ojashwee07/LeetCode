@@ -439,6 +439,7 @@ A Curated Collection of LeetCode Problems for Coding Interview Preparation
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Ojashwee07/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ojashwee07/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ojashwee07/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Ojashwee07/LeetCode/tree/master/0486-predict-the-winner) |
@@ -751,4 +752,8 @@ A Curated Collection of LeetCode Problems for Coding Interview Preparation
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Ojashwee07/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ojashwee07/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
